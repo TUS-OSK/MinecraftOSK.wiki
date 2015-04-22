@@ -14,3 +14,32 @@ Download files
 
 Unzip to "/MinecraftOSK/OSKMod"
 
+open with cmd and run under commands
+- gradlew setupDecompWorkspace
+- gradlew setupDevWorkspace ideaModule
+- gradlew idea
+
+# second
+Open "/MinecraftOSK/OSKMod/OSKMod.ipr" with IDEA
+
+Run command "gradlew genIntellijRuns" in cmd
+
+Return IDEA and reload project
+
+If IDEA ask to import build.gradle, follow message
+
+# third
+Make under folders at "/MinecraftOSK/OSKMod/"
+- run
+ - client
+ - server
+
+Setting IDEA "Run/Debug Configurations => Application => Minecraft client/Minecraft server => working directory => "eclipse"" to "run\client" or "run\server"
+
+Delete folder at "OSKMod/eclipse" without "/.metadata"
+
+Delete folder at "OSKMod/src/main/java/com/exsample"
+
+Run "Debug 'Minecraft Client'" in IDEA
+
+If OSKCore exist in Mod option, setup is complete
