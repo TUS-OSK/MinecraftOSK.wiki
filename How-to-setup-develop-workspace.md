@@ -13,17 +13,19 @@
 Download files
 - [Minecraft Forge 1.8-11.14.1.1334-src](http://files.minecraftforge.net/)
 
-Unzip to "/MinecraftOSK/OSKMod"
+Unzip to "<anyprace>\OSKMod"
 
 open with cmd and run under commands
 - gradlew setupDecompWorkspace
 - gradlew setupDevWorkspace ideaModule
 - gradlew idea
 
+copy all files to "MinecraftOSK\OSKMod"(cloned repository) without "OSKMod.iml", "OSKMod.ipr", "\src\main\resources\mcmod.info"
+
 # second
 Open "/MinecraftOSK/OSKMod/OSKMod.ipr" with IDEA
 
-Run command "gradlew genIntellijRuns" in cmd
+Press Alt+F12 and Run command "gradlew genIntellijRuns"
 
 Return IDEA and reload project
 
