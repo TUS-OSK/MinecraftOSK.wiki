@@ -4,7 +4,8 @@
  - IntellijIDEA 14.1.1
 - JavaSDK
  - jdk1.8.0_45
-  - set JAVA_HOME
+  - set JAVA_HOME with short path
+   - example "C:\PROGRA~1\Java\jdk1.8.0_45"
 - Minecraft
  - 1.8
 
