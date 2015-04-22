@@ -35,7 +35,9 @@ Make under folders at "/MinecraftOSK/OSKMod/"
  - client
  - server
 
-Setting IDEA "Run/Debug Configurations => Application => Minecraft client/Minecraft server => working directory => "eclipse"" to "run\client" or "run\server"
+Setting IDEA "Run/Debug Configurations => Application => Minecraft client/Minecraft server => working directory => "eclipse"" to "run\client"/"run\server"
+
+Setting IDEA Project SDK to jdk1.8.0_45 and Project Language level to 8 at "Project Structure => Project Settings => Project"
 
 Delete folder at "OSKMod/eclipse" without "/.metadata"
 
