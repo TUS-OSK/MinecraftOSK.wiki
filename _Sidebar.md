@@ -1,8 +1,8 @@
 ### [トップページ](Home)
 ----
-### [OSKサーバーについて]()
+### [OSK サーバーについて]()
 ----
-### [OSK Modについて]()
+### [OSK Mod について](OSK Mod について)
 ----
 ### [For modders]()
 - [How to setup DE](How to setup development workspace)
