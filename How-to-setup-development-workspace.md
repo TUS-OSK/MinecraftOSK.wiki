@@ -13,7 +13,7 @@
 Download files
 - [Minecraft Forge 1.8-11.14.1.1334-src](http://files.minecraftforge.net/)
 
-Unzip to "<anyprace>\OSKMod"
+Unzip to "(anyprace)\OSKMod"
 
 open with cmd and run under commands
 - gradlew setupDecompWorkspace
