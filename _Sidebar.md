@@ -16,6 +16,7 @@
 - [生物](生物)
 - [モンスター](モンスター)
 - [Outlaw](Outlaw)
+- [プレイヤー](プレイヤー)
 
 ----
 ### [For modders](For modders)
