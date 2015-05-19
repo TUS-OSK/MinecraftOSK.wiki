@@ -1,50 +1,48 @@
-# premise
-## Development environment
+# 前提
+## 開発環境
 - IDE
  - IntellijIDEA 14.1.1
 - JavaSDK
  - jdk1.8.0_45
    - set JAVA_HOME with short path
-     - example "C:\PROGRA~1\Java\jdk1.8.0_45"
+     - 例: "C:\PROGRA~1\Java\jdk1.8.0_45"
 - Minecraft
  - 1.8
 
-# first
-Download files
+## 手順
+以下をダウンロード
 - [Minecraft Forge 1.8-11.14.1.1334-src](http://files.minecraftforge.net/)
 
-Unzip to "(anyprace)\OSKMod"
+"(anyprace)\OSKMod" に解凍
 
-open with cmd and run under commands
+コマンドプロンプトで開き、以下のコマンドを実行
 - gradlew setupDecompWorkspace
 - gradlew setupDevWorkspace ideaModule
 - gradlew idea
 
-copy all files to "MinecraftOSK\OSKMod"(cloned repository) without "OSKMod.iml", "OSKMod.ipr", "\src\main\resources\mcmod.info"
+"OSKMod.iml", "OSKMod.ipr", "\src\main\resources\mcmod.info"以外のファイルを"MinecraftOSK\OSKMod"(クローンしたレポジトリ)へコピー
 
-# second
-Open "/MinecraftOSK/OSKMod/OSKMod.ipr" with IDEA
+IDEAで"/MinecraftOSK/OSKMod/OSKMod.ipr"を開く
 
-Press Alt+F12 and Run command "gradlew genIntellijRuns"
+Alt+F12を押し、"gradlew genIntellijRuns"と書いて実行
 
-Return IDEA and reload project
+プロジェクトをリロード
 
-If IDEA ask to import build.gradle, follow message
+もしIDEAがbuild.gradleをインポートするか聞いてきたら、それに従う
 
-# third
-Make under folders at "/MinecraftOSK/OSKMod/"
+"/MinecraftOSK/OSKMod/"以下に次のようにフォルダを作る
 - run
  - client
  - server
 
-Setting IDEA "Run/Debug Configurations => Application => Minecraft client/Minecraft server => working directory => "eclipse"" to "run\client"/"run\server"
+IDEAで、"Run/Debug Configurations => Application => Minecraft client/Minecraft server => working directory"のeclipse"をそれぞれ"run\client"、"run\server"に変える
 
-Setting IDEA Project SDK to jdk1.8.0_45 and Project Language level to 8 at "Project Structure => Project Settings => Project"
+"Project Structure => Project Settings => Project"の"Project SDK"を"jdk1.8.0_45"に、"Project Language level"を"8"に設定
 
-Delete folder at "OSKMod/eclipse" without "/.metadata"
+"OSKMod/eclipse"を"/.metadata"以外全て消す
 
-Delete folder at "OSKMod/src/main/java/com/exsample"
+"OSKMod/src/main/java/com/exsample"を消す
 
-Run "Debug 'Minecraft Client'" in IDEA
+IDEAで"Debug 'Minecraft Client'"を実行
 
-If OSKCore exist in Mod option, setup is complete
+Mod optionの中にOSK Modの項目があれば、完了
