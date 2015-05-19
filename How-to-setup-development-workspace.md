@@ -9,7 +9,7 @@
 - Minecraft
  - 1.8
 
-## 手順
+# 手順
 以下をダウンロード
 - [Minecraft Forge 1.8-11.14.1.1334-src](http://files.minecraftforge.net/)
 
