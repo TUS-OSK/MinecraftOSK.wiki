@@ -4,7 +4,7 @@
  - IntellijIDEA 14.1.1
 - JavaSDK
  - jdk1.8.0_45
-   - JAVA_HOMEの環境変数をショートパスで記述
+   - **JAVA_HOMEの環境変数をショートパスで記述**
      - 例: "C:\PROGRA~1\Java\jdk1.8.0_45"
 - Minecraft
  - 1.8
@@ -20,7 +20,7 @@
 - gradlew setupDevWorkspace ideaModule
 - gradlew idea
 
-"OSKMod.iml", "OSKMod.ipr", "\src\main\resources\mcmod.info"以外のファイルを"MinecraftOSK\OSKMod"(クローンしたレポジトリ)へコピー
+全てののファイルを"MinecraftOSK\OSKMod"(クローンしたレポジトリ)へコピー。ただし、上書きするか聞かれた場合は上書きしない
 
 IDEAで"/MinecraftOSK/OSKMod/OSKMod.ipr"を開く
 
