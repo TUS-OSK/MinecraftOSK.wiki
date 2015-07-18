@@ -1,7 +1,7 @@
 # 前提
 ## 開発環境
 - IDE
- - IntellijIDEA 14.1.1
+ - IntellijIDEA 14.1.4
 - JavaSDK
  - jdk1.8.0_45
    - **JAVA_HOMEの環境変数をショートパスで記述**
@@ -11,7 +11,7 @@
 
 # 手順
 以下をダウンロード
-- [Minecraft Forge 1.8-11.14.1.1334-src](http://files.minecraftforge.net/)
+- [Minecraft Forge 1.8-11.14.3.1450-src](http://files.minecraftforge.net/)
 
 "(anyprace)\OSKMod" に解凍
 
